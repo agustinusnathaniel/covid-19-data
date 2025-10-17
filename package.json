@@ -30,7 +30,7 @@
     "@fontsource/jost": "^5.0.15",
     "@lottiefiles/react-lottie-player": "^3.5.3",
     "animated-number-react": "^0.1.2",
-    "axios": "^1.6.2",
+    "axios": "^1.12.0",
     "framer-motion": "^10.16.11",
     "next": "^14.0.3",
     "next-pwa": "^5.6.0",
